@@ -30,5 +30,9 @@ Host 只返回「最近会话」和「最耗会话」中的有限条目。会话
 ```sh
 node --test
 mkdir -p dist
-zip -X dist/group-chat-usage.zip manifest.json index.mjs usage.mjs style.css
+zip -X dist/group-chat-usage.zip manifest.json index.mjs usage.mjs style.css LICENSE GPL-3.0.txt
 ```
+
+## 许可证
+
+本插件采用 [GNU Lesser General Public License v3.0](LICENSE)（`LGPL-3.0-only`）。该许可证引用的 [GNU GPL v3.0 条款](GPL-3.0.txt)随插件一同分发。
