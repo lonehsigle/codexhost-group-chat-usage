@@ -1,0 +1,23 @@
+[data-cx-web-ext-mount="group-chat-usage"] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 2px 14px;
+  min-width: 0;
+  color: var(--dsw-alias-label-secondary, currentColor);
+  font-size: 12px;
+  line-height: 18px;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+[data-cx-web-ext-mount="group-chat-usage"] > strong {
+  color: var(--dsw-alias-label-primary, currentColor);
+  font-weight: 500;
+}
+
+[data-cx-web-ext-mount="group-chat-usage"] > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}

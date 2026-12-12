@@ -1,0 +1,18 @@
+{
+  "manifestVersion": 2,
+  "id": "group-chat-usage",
+  "name": { "en": "Group Chat Usage", "zh-CN": "群聊用量" },
+  "version": "1.0.0",
+  "author": "lonehsigle",
+  "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
+  "description": {
+    "en": "Show total tokens and estimated cost below the main group chat composer.",
+    "zh-CN": "在群聊主会话的输入框下方显示累计 Token 和预估费用。"
+  },
+  "details": {
+    "en": "Counts each member thread once, including available former threads. Reused threads may include usage outside the group. Missing data is marked as partial.",
+    "zh-CN": "按成员会话去重，包含群聊记录中保留的历史会话。复用会话时可能包含群外用量，数据不全时显示小计。"
+  },
+  "categories": ["analytics", "interface"],
+  "web": { "apiVersion": 1, "entry": "index.mjs", "style": "style.css" }
+}
